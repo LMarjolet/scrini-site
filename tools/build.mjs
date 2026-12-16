@@ -140,7 +140,7 @@ const SITEMAP_PAGES = [
 ];
 // Date annoncee aux moteurs. Elle se change a la main : la recalculer a chaque
 // generation ferait mentir le fichier sur des pages qui n'ont pas bouge.
-const LASTMOD = '2026-11-23';
+const LASTMOD = '2026-12-16';
 
 // Les deux listes ci-dessus ne font qu'ordonner : elles doivent porter
 // exactement les memes langues et les memes pages que le site. Sans ce
