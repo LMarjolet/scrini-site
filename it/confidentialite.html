@@ -115,7 +115,7 @@
 <section>
 <h2>Dove sono ospitati i tuoi dati</h2>
 <p>Il database e il servizio di autenticazione sono ospitati da <b>Supabase</b>, nella regione <b>eu-west-3 (Parigi, Francia)</b>: la tua libreria e il tuo account sono archiviati su server situati in Francia. Supabase è una società statunitense, la cui infrastruttura dati si trova in questo caso in Europa.</p>
-<p>Alcuni servizi di terzi, descritti più avanti, ricevono comunque dei dati e possono trattarli fuori dall'Unione europea: l'invio delle email di accesso, l'accesso con Google o Apple se lo scegli, le locandine e le immagini, caricate dai server di TMDB, e i servizi di Google (trailer di YouTube, versione web).</p>
+<p>Alcuni servizi di terzi, descritti più avanti, ricevono comunque dei dati e possono trattarli fuori dall'Unione europea: l'accesso con Google o Apple se lo scegli, le locandine e le immagini, caricate dai server di TMDB, e i servizi di Google (trailer di YouTube, versione web).</p>
 <p>Ogni account è isolato a livello del database stesso: le regole di sicurezza del server consentono la lettura e la scrittura di una riga solo all'account che l'ha creata.</p>
 </section>
 
@@ -124,8 +124,8 @@
 <h3>The Movie Database (TMDB)</h3>
 <p>Le schede di film e serie provengono da TMDB. Le tue richieste passano da un server relay che interroga TMDB <b>senza trasmettere la tua identità</b>: TMDB riceve la ricerca, mai l'informazione su chi la fa. La disponibilità in streaming proviene da JustWatch, tramite TMDB. Questa app utilizza l'API di TMDB ma non è approvata né certificata da TMDB.</p>
 <p>Le locandine e le immagini, invece, vengono caricate direttamente dai server di immagini di TMDB, che ricevono in quell'occasione il tuo indirizzo IP, ma né il tuo account né la tua libreria.</p>
-<h3>Resend (invio delle email)</h3>
-<p>I codici di accesso ti vengono inviati da <b>Resend</b>, società statunitense, che riceve in questa occasione il tuo indirizzo email e il codice. Non ha accesso né alla tua libreria né al resto dei tuoi dati.</p>
+<h3>Amazon SES (invio delle email)</h3>
+<p>I codici di accesso ti vengono inviati da <b>Amazon SES</b>, un servizio di Amazon Web Services, che riceve in questa occasione il tuo indirizzo email e il codice. Le email partono dai suoi server di Stoccolma, in Svezia. Amazon Web Services è una società statunitense; non ha accesso né alla tua libreria né al resto dei tuoi dati.</p>
 <h3>Accesso con Google o Apple</h3>
 <p>Se scegli di accedere con un account Google o Apple, il fornitore interessato sa che accedi a Scrini e ci trasmette il tuo indirizzo email, il tuo nome e — per Google — l'indirizzo della tua foto profilo. Questi ultimi due non sono richiesti da nessuna funzione dell'app. Vengono conservati con il tuo account, senza essere letti né mostrati. Non riceviamo né la tua password né il contenuto del tuo account presso di loro. L'accesso con un codice ricevuto via email evita del tutto questo passaggio.</p>
 <h3>YouTube (trailer)</h3>

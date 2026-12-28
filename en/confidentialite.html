@@ -115,7 +115,7 @@
 <section>
 <h2>Where your data is hosted</h2>
 <p>The database and the authentication service are hosted by <b>Supabase</b>, in the <b>eu-west-3 (Paris, France)</b> region: your library and your account are stored on servers located in France. Supabase is an American company, whose data infrastructure here is in Europe.</p>
-<p>Some third-party services, described below, do receive data and may process it outside the European Union: the delivery of sign-in emails, Google or Apple sign-in if you choose it, posters and images, loaded from TMDB's servers, and Google services (YouTube trailers, the web version).</p>
+<p>Some third-party services, described below, do receive data and may process it outside the European Union: Google or Apple sign-in if you choose it, posters and images, loaded from TMDB's servers, and Google services (YouTube trailers, the web version).</p>
 <p>Each account is isolated at the database level itself: the server's security rules only allow a row to be read and written by the account that created it.</p>
 </section>
 
@@ -124,8 +124,8 @@
 <h3>The Movie Database (TMDB)</h3>
 <p>Movie and TV show pages come from TMDB. Your requests go through a relay server that queries TMDB <b>without passing on your identity</b>: TMDB receives the search, never who made it. Streaming availability comes from JustWatch, via TMDB. This app uses the TMDB API but is not endorsed or certified by TMDB.</p>
 <p>Posters and images, however, are loaded directly from TMDB's image servers, which receive your IP address in the process — but neither your account nor your library.</p>
-<h3>Resend (sending emails)</h3>
-<p>Sign-in codes are sent to you by <b>Resend</b>, an American company, which receives your email address and the code for that purpose. It has no access to your library or to the rest of your data.</p>
+<h3>Amazon SES (sending emails)</h3>
+<p>Sign-in codes are sent to you by <b>Amazon SES</b>, an Amazon Web Services service, which receives your email address and the code for that purpose. The emails leave from its servers in Stockholm, Sweden. Amazon Web Services is an American company; it has no access to your library or to the rest of your data.</p>
 <h3>Signing in with Google or Apple</h3>
 <p>If you choose to sign in with a Google or Apple account, that provider knows you're signing in to Scrini and sends us your email address, your name and — for Google — the address of your profile picture. None of the app's features ask for the last two. They're kept with your account, without being read or displayed. We never receive your password or the contents of your account with them. Signing in with a code sent by email avoids this step entirely.</p>
 <h3>YouTube (trailers)</h3>

@@ -115,7 +115,7 @@
 <section>
 <h2>Wo deine Daten gespeichert werden</h2>
 <p>Die Datenbank und der Authentifizierungsdienst werden von <b>Supabase</b> in der Region <b>eu-west-3 (Paris, Frankreich)</b> gehostet: Deine Bibliothek und dein Konto liegen auf Servern in Frankreich. Supabase ist ein US-amerikanisches Unternehmen, dessen Dateninfrastruktur sich in diesem Fall in Europa befindet.</p>
-<p>Einige weiter unten beschriebene Drittdienste erhalten jedoch Daten und können sie außerhalb der Europäischen Union verarbeiten: die Zustellung der Anmelde-E-Mails, die Anmeldung mit Google oder Apple, wenn du sie wählst, Poster und Bilder, die von den Servern von TMDB geladen werden, und die Dienste von Google (YouTube-Trailer, Webversion).</p>
+<p>Einige weiter unten beschriebene Drittdienste erhalten jedoch Daten und können sie außerhalb der Europäischen Union verarbeiten: die Anmeldung mit Google oder Apple, wenn du sie wählst, Poster und Bilder, die von den Servern von TMDB geladen werden, und die Dienste von Google (YouTube-Trailer, Webversion).</p>
 <p>Jedes Konto ist auf Ebene der Datenbank selbst abgeschottet: Die Sicherheitsregeln des Servers erlauben das Lesen und Schreiben einer Zeile nur dem Konto, das sie angelegt hat.</p>
 </section>
 
@@ -124,8 +124,8 @@
 <h3>The Movie Database (TMDB)</h3>
 <p>Die Infos zu Filmen und Serien stammen von TMDB. Deine Anfragen laufen über einen Relay-Server, der TMDB abfragt, <b>ohne deine Identität zu übermitteln</b>: TMDB erhält die Suche, aber nie die Information, wer sie stellt. Die Streaming-Verfügbarkeit stammt von JustWatch, über TMDB. Diese App nutzt die TMDB-API, wird aber von TMDB weder unterstützt noch zertifiziert.</p>
 <p>Poster und Bilder werden dagegen direkt von den Bildservern von TMDB geladen, die dabei deine IP-Adresse erhalten – aber weder dein Konto noch deine Bibliothek.</p>
-<h3>Resend (E-Mail-Versand)</h3>
-<p>Die Anmeldecodes werden dir von <b>Resend</b> geschickt, einem US-amerikanischen Unternehmen, das dabei deine E-Mail-Adresse und den Code erhält. Es hat weder Zugriff auf deine Bibliothek noch auf deine übrigen Daten.</p>
+<h3>Amazon SES (E-Mail-Versand)</h3>
+<p>Die Anmeldecodes werden dir von <b>Amazon SES</b> geschickt, einem Dienst von Amazon Web Services, der dabei deine E-Mail-Adresse und den Code erhält. Die E-Mails werden von Servern in Stockholm, Schweden, verschickt. Amazon Web Services ist ein US-amerikanisches Unternehmen; es hat weder Zugriff auf deine Bibliothek noch auf deine übrigen Daten.</p>
 <h3>Anmeldung mit Google oder Apple</h3>
 <p>Wenn du dich mit einem Google- oder Apple-Konto anmeldest, weiß der jeweilige Anbieter, dass du dich bei Scrini anmeldest, und übermittelt uns deine E-Mail-Adresse, deinen Namen und – bei Google – die Adresse deines Profilbilds. Die beiden letzten Angaben werden von keiner Funktion der App benötigt. Sie werden mit deinem Konto gespeichert, ohne gelesen oder angezeigt zu werden. Wir erhalten weder dein Passwort noch den Inhalt deines Kontos bei diesen Anbietern. Mit der Anmeldung per Code, den du per E-Mail erhältst, umgehst du diesen Weg vollständig.</p>
 <h3>YouTube (Trailer)</h3>

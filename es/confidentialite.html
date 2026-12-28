@@ -115,7 +115,7 @@
 <section>
 <h2>Dónde se alojan tus datos</h2>
 <p>La base de datos y el servicio de autenticación los aloja <b>Supabase</b>, en la región <b>eu-west-3 (París, Francia)</b>: tu biblioteca y tu cuenta se guardan en servidores situados en Francia. Supabase es una empresa estadounidense, cuya infraestructura de datos se encuentra en este caso en Europa.</p>
-<p>Algunos servicios de terceros, descritos más abajo, reciben sin embargo datos y pueden tratarlos fuera de la Unión Europea: el envío de los correos de inicio de sesión, el inicio de sesión con Google o Apple si lo eliges, los carteles e imágenes, cargados desde los servidores de TMDB, y los servicios de Google (tráileres de YouTube, versión web).</p>
+<p>Algunos servicios de terceros, descritos más abajo, reciben sin embargo datos y pueden tratarlos fuera de la Unión Europea: el inicio de sesión con Google o Apple si lo eliges, los carteles e imágenes, cargados desde los servidores de TMDB, y los servicios de Google (tráileres de YouTube, versión web).</p>
 <p>Cada cuenta está aislada en la propia base de datos: las reglas de seguridad del servidor solo permiten leer y escribir una fila a la cuenta que la creó.</p>
 </section>
 
@@ -124,8 +124,8 @@
 <h3>The Movie Database (TMDB)</h3>
 <p>Las fichas de películas y series proceden de TMDB. Tus consultas pasan por un servidor intermediario que consulta a TMDB <b>sin transmitir tu identidad</b>: TMDB recibe la búsqueda, nunca la información de quién la hace. La disponibilidad en streaming procede de JustWatch, a través de TMDB. Esta aplicación utiliza la API de TMDB, pero TMDB no la respalda ni la certifica.</p>
 <p>Los carteles y las imágenes, en cambio, se cargan directamente desde los servidores de imágenes de TMDB, que reciben así tu dirección IP, pero ni tu cuenta ni tu biblioteca.</p>
-<h3>Resend (envío de correos)</h3>
-<p>Los códigos de inicio de sesión te los envía <b>Resend</b>, una empresa estadounidense que, para ello, recibe tu dirección de correo y el código. No tiene acceso a tu biblioteca ni al resto de tus datos.</p>
+<h3>Amazon SES (envío de correos)</h3>
+<p>Los códigos de inicio de sesión te los envía <b>Amazon SES</b>, un servicio de Amazon Web Services que, para ello, recibe tu dirección de correo y el código. Los correos salen de sus servidores de Estocolmo, en Suecia. Amazon Web Services es una empresa estadounidense; no tiene acceso a tu biblioteca ni al resto de tus datos.</p>
 <h3>Inicio de sesión con Google o Apple</h3>
 <p>Si decides iniciar sesión con una cuenta de Google o de Apple, el proveedor correspondiente sabe que inicias sesión en Scrini y nos transmite tu dirección de correo, tu nombre y, en el caso de Google, la dirección de tu foto de perfil. Ninguna función de la aplicación necesita estos dos últimos datos. Se guardan con tu cuenta, sin que se lean ni se muestren. No recibimos ni tu contraseña ni el contenido de tu cuenta en esos servicios. El inicio de sesión con un código recibido por correo evita por completo este paso.</p>
 <h3>YouTube (tráileres)</h3>
