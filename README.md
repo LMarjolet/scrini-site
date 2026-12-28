@@ -140,6 +140,10 @@ Plusieurs choses vivent ici en copie et se désynchronisent en silence :
   politique de confidentialité, elle, est un texte séparé : une FAQ qui la
   contredit est pire que pas de FAQ — c'est la politique qui engage, et l'écart
   se retourne contre elle.
+- **Le premium à venir**, dans la réponse « Scrini est-elle gratuite ? » de la
+  FAQ : la même liste, ce qui reste gratuit et la promesse aux 1 000 premiers
+  comptes que la feuille d'explication de l'application
+  (`docs/premium.md` là-bas). Ni prix, ni date, ni « bientôt ».
 - **Les pages d'usage** (`suivre-ses-series`, `agenda-sorties`,
   `suivre-ses-animes`), qui décrivent des fonctions précises pour être trouvées
   par une recherche. Une fonction retirée ou modifiée doit y être corrigée : une
