@@ -51,7 +51,7 @@
   "accueil-personnalisable": "Home personalizzabile",
   "statistiques": "Statistiche",
   "theme-sombre-ou-clair": "Tema scuro o chiaro",
-  "import-depuis-d-autres-applications": "Importazione da altre app",
+  "import-depuis-d-autres-applications": "Importazione da TV Time, Trakt, Letterboxd…",
   "a-venir": "In arrivo",
   "developpement-du-volet-social-amis-et": "Sviluppo della parte social: amici e commenti",
   "badges-et-succes": "Badge e traguardi",
@@ -108,7 +108,7 @@
   "c-est-un-detail-dont-on-ne-mesure-l": "È un dettaglio di cui si capisce l'importanza solo una volta che lo si ha. Quando una stagione è ancora in onda, la maggior parte dei contatori mostra i progressi sul totale annunciato: hai visto i sei episodi usciti su dieci, e ti ritrovi con un 60% e una stagione incompiuta. È sbagliato: sei in pari.",
   "scrini-ne-compte-que-les-episodes": "Scrini conta solo gli episodi effettivamente usciti. Una serie seguita settimana dopo settimana risulta quindi completata finché non c'è niente di nuovo, e torna in arretrato il giorno in cui esce un episodio. La differenza tra «mi mancano quattro episodi» e «non sono ancora usciti» cambia il modo in cui passi la serata.",
   "retrouver-ou-le-regarder": "Ritrovare dove guardarlo",
-  "une-fois-l-episode-identifie-reste-a": "Una volta individuato l'episodio, resta da sapere dove si trova. Ogni titolo indica le piattaforme che lo offrono nel paese scelto nelle impostazioni dell'app, oltre al cast. Questa informazione proviene da JustWatch, tramite TMDB: vale quanto vale il loro rilevamento, e un'esclusiva che cambia piattaforma può richiedere qualche giorno per essere aggiornata.",
+  "une-fois-l-episode-identifie-reste-a": "Una volta individuato l'episodio, resta da sapere dove si trova. Ogni titolo indica le piattaforme che lo offrono nel paese scelto nelle impostazioni dell'app, oltre al cast. Questa informazione proviene da JustWatch, tramite TMDB: vale quanto vale il loro rilevamento, e un'esclusiva che cambia piattaforma può richiedere qualche giorno per essere aggiornata. Indica i tuoi abbonamenti in «Le mie piattaforme»: i loghi appaiono sui titoli, e il filtro «Sulle mie piattaforme» mostra solo ciò che puoi già guardare.",
   "ta-liste-t-appartient": "La tua lista ti appartiene",
   "tout-ce-que-tu-coches-s-exporte-au-format": "Tutto ciò che spunti si può esportare in un foglio di calcolo da «Esporta i miei dati», nelle «Impostazioni», in qualsiasi momento, senza richieste da fare né tempi di attesa. È la garanzia che conta quando affidi anni di visioni a un'app: puoi portarli via con te. Il resto — cosa viene conservato, dove e per quanto tempo — è descritto nell'",
   "politique-de-confidentialite-2": "informativa sulla privacy",
@@ -336,6 +336,9 @@
   "tes-plateformes-de-streaming": "Piattaforme di streaming a cui sei abbonato, se le indichi",
   "te-montrer-ce-que-tu-peux-regarder": "Tenere conto dei tuoi abbonamenti per proporti dei titoli. Per ora l'elenco viene solo salvato: questa funzione arriverà in una prossima versione. Si compila e si svuota nelle Preferenze, e non viene trasmesso a nessuno.",
   "historique-des-imports": "Cronologia delle importazioni: origine, nome del file, titoli aggiunti e le righe del file non riconosciute",
-  "pouvoir-defaire-un-import": "Poter annullare un’importazione e ritrovare ciò che non è stato possibile collegare a un titolo."
+  "pouvoir-defaire-un-import": "Poter annullare un’importazione e ritrovare ciò che non è stato possibile collegare a un titolo.",
+  "tes-plateformes-de-streaming-sur-chaque": "Le tue piattaforme di streaming su ogni titolo",
+  "peut-on-importer-sa-liste-depuis-une": "Si può importare la propria lista da un'altra app?",
+  "oui-depuis-letterboxd-trakt-tv-time": "Sì, da Letterboxd, Trakt, TV Time, SeriesGuide, Refract o BetaSeries: nell'app, «Importa i miei dati» legge il file prodotto dalla loro esportazione. TV Time ha chiuso, ma il suo archivio gdpr-data.zip si può ancora leggere se l'avevi richiesto in tempo: serie, episodi, film, voti e liste. I titoli non riconosciuti ti vengono indicati, così puoi aggiungerli a mano."
  }
 }

@@ -51,7 +51,7 @@
   "accueil-personnalisable": "Tela inicial personalizável",
   "statistiques": "Estatísticas",
   "theme-sombre-ou-clair": "Tema escuro ou claro",
-  "import-depuis-d-autres-applications": "Importação de outros apps",
+  "import-depuis-d-autres-applications": "Importação do TV Time, Trakt, Letterboxd…",
   "a-venir": "Em breve",
   "developpement-du-volet-social-amis-et": "Mais recursos sociais: amigos e comentários",
   "badges-et-succes": "Medalhas e conquistas",
@@ -108,7 +108,7 @@
   "c-est-un-detail-dont-on-ne-mesure-l": "É um detalhe cuja importância só se percebe depois de ter. Quando uma temporada ainda está no ar, a maioria dos contadores mostra o progresso sobre o total anunciado: você viu os seis episódios lançados de dez, e aparece 60% e uma temporada incompleta. Está errado — você está em dia.",
   "scrini-ne-compte-que-les-episodes": "O Scrini só conta os episódios que já foram lançados. Uma série acompanhada semana a semana aparece, portanto, como concluída enquanto não há nada novo, e volta a ficar atrasada no dia em que sai um episódio. A diferença entre “faltam quatro episódios” e “ainda não saiu nenhum” muda o que você vai fazer da sua noite.",
   "retrouver-ou-le-regarder": "Descobrir onde assistir",
-  "une-fois-l-episode-identifie-reste-a": "Depois de identificar o episódio, falta saber onde ele está. Cada título mostra as plataformas que o oferecem no país escolhido nas preferências do app, além do elenco. Essa informação vem do JustWatch, via TMDB: ela é tão boa quanto o levantamento deles, e uma exclusividade que muda de mãos pode levar alguns dias para aparecer.",
+  "une-fois-l-episode-identifie-reste-a": "Depois de identificar o episódio, falta saber onde ele está. Cada título mostra as plataformas que o oferecem no país escolhido nas preferências do app, além do elenco. Essa informação vem do JustWatch, via TMDB: ela é tão boa quanto o levantamento deles, e uma exclusividade que muda de mãos pode levar alguns dias para aparecer. Indique suas assinaturas em “Minhas plataformas”: os logos aparecem nos títulos, e o filtro “Nas minhas plataformas” mostra só o que você já pode assistir.",
   "ta-liste-t-appartient": "Sua lista é sua",
   "tout-ce-que-tu-coches-s-exporte-au-format": "Tudo o que você marca pode ser exportado em planilha em “Configurações”, opção “Exportar meus dados”, a qualquer momento, sem pedido nem espera. É a garantia que importa quando você confia anos do que assistiu a um app: você pode levar tudo com você. O resto — o que é guardado, onde e por quanto tempo — está descrito na ",
   "politique-de-confidentialite-2": "política de privacidade",
@@ -336,6 +336,9 @@
   "tes-plateformes-de-streaming": "Plataformas de streaming que você assina, se você as indicar",
   "te-montrer-ce-que-tu-peux-regarder": "Levar em conta suas assinaturas ao sugerir títulos. Por enquanto, a lista é apenas guardada: esse recurso chegará em uma próxima versão. Ela é preenchida e esvaziada em Preferências, e não é repassada a ninguém.",
   "historique-des-imports": "Histórico de importações: origem, nome do arquivo, títulos adicionados e as linhas do arquivo que não foram reconhecidas",
-  "pouvoir-defaire-un-import": "Poder desfazer uma importação e recuperar o que não pôde ser associado a um título."
+  "pouvoir-defaire-un-import": "Poder desfazer uma importação e recuperar o que não pôde ser associado a um título.",
+  "tes-plateformes-de-streaming-sur-chaque": "Suas plataformas de streaming em cada título",
+  "peut-on-importer-sa-liste-depuis-une": "Dá para importar minha lista de outro app?",
+  "oui-depuis-letterboxd-trakt-tv-time": "Sim, do Letterboxd, Trakt, TV Time, SeriesGuide, Refract ou BetaSeries: no app, “Importar meus dados” lê o arquivo gerado pela exportação deles. O TV Time encerrou as atividades, mas o arquivo gdpr-data.zip ainda pode ser lido se você o pediu a tempo: séries, episódios, filmes, notas e listas. Os títulos não reconhecidos são indicados, para você adicionar à mão."
  }
 }

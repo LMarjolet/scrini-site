@@ -51,7 +51,7 @@
   "accueil-personnalisable": "홈 화면 구성",
   "statistiques": "통계",
   "theme-sombre-ou-clair": "다크 또는 라이트 테마",
-  "import-depuis-d-autres-applications": "다른 앱에서 가져오기",
+  "import-depuis-d-autres-applications": "TV Time, Trakt, Letterboxd 등에서 가져오기",
   "a-venir": "준비 중",
   "developpement-du-volet-social-amis-et": "소셜 기능 확장: 친구와 코멘트",
   "badges-et-succes": "배지와 업적",
@@ -108,7 +108,7 @@
   "c-est-un-detail-dont-on-ne-mesure-l": "써 보기 전에는 얼마나 중요한지 모르는 디테일이에요. 시즌이 아직 방영 중일 때, 대부분의 카운터는 발표된 전체 에피소드 수를 기준으로 진행률을 보여 줘요. 10개 중 공개된 6개를 다 봤는데 60%, 시즌 미완료라고 나오는 거죠. 사실과 달라요. 이미 따라잡은 상태니까요.",
   "scrini-ne-compte-que-les-episodes": "Scrini는 실제로 공개된 에피소드만 세요. 그래서 매주 따라 보는 시리즈는 새 에피소드가 없는 동안에는 다 본 것으로 표시되고, 새 에피소드가 나오는 날 다시 볼 게 남은 상태로 돌아가요. “네 편이 남았다”와 “아직 안 나왔다”는 오늘 저녁을 어떻게 보낼지를 바꿔 놓아요.",
   "retrouver-ou-le-regarder": "어디서 볼 수 있는지 확인하기",
-  "une-fois-l-episode-identifie-reste-a": "볼 에피소드를 찾았다면, 이제 어디서 볼 수 있는지 알아야겠죠. 작품마다 앱 설정에서 선택한 국가나 지역을 기준으로 볼 수 있는 플랫폼과 출연진을 보여 줘요. 이 정보는 TMDB를 통해 JustWatch에서 가져와요. 그쪽 데이터만큼만 정확하고, 독점 작품이 다른 플랫폼으로 옮겨 가면 반영되기까지 며칠 걸릴 수 있어요.",
+  "une-fois-l-episode-identifie-reste-a": "볼 에피소드를 찾았다면, 이제 어디서 볼 수 있는지 알아야겠죠. 작품마다 앱 설정에서 선택한 국가나 지역을 기준으로 볼 수 있는 플랫폼과 출연진을 보여 줘요. 이 정보는 TMDB를 통해 JustWatch에서 가져와요. 그쪽 데이터만큼만 정확하고, 독점 작품이 다른 플랫폼으로 옮겨 가면 반영되기까지 며칠 걸릴 수 있어요. ‘내 스트리밍 서비스’에 구독 중인 서비스를 등록하면 작품에 로고가 표시되고, ‘내 서비스에서 보기’ 필터로 지금 바로 볼 수 있는 작품만 볼 수 있어요.",
   "ta-liste-t-appartient": "내 기록은 내 것",
   "tout-ce-que-tu-coches-s-exporte-au-format": "체크한 모든 기록은 ‘설정’ 화면의 ‘내 데이터 내보내기’로 언제든 스프레드시트로 내보낼 수 있어요. 따로 요청할 필요도, 기다릴 필요도 없어요. 몇 년 치 시청 기록을 앱에 맡길 때 중요한 건 바로 이 보장이에요. 언제든 가지고 떠날 수 있다는 것. 그 밖에 무엇이, 어디에, 얼마나 오래 보관되는지는 ",
   "politique-de-confidentialite-2": "개인정보 처리방침",
@@ -336,6 +336,9 @@
   "tes-plateformes-de-streaming": "구독 중인 스트리밍 서비스(직접 입력한 경우)",
   "te-montrer-ce-que-tu-peux-regarder": "구독 중인 서비스를 고려해 작품을 추천하는 데 써요. 지금은 목록을 저장하기만 하고, 이 기능은 다음 버전에서 추가돼요. 환경설정에서 추가하거나 지울 수 있고, 누구에게도 전달하지 않아요.",
   "historique-des-imports": "가져오기 기록: 출처, 파일 이름, 추가된 작품, 인식되지 않은 파일의 줄",
-  "pouvoir-defaire-un-import": "가져오기를 되돌리고, 작품과 연결하지 못한 항목을 다시 찾을 수 있게 해요."
+  "pouvoir-defaire-un-import": "가져오기를 되돌리고, 작품과 연결하지 못한 항목을 다시 찾을 수 있게 해요.",
+  "tes-plateformes-de-streaming-sur-chaque": "작품마다 내 스트리밍 서비스 표시",
+  "peut-on-importer-sa-liste-depuis-une": "다른 앱에서 목록을 가져올 수 있나요?",
+  "oui-depuis-letterboxd-trakt-tv-time": "네, Letterboxd, Trakt, TV Time, SeriesGuide, Refract, BetaSeries에서 가져올 수 있어요. 앱의 ‘내 데이터 가져오기’가 해당 앱에서 내보낸 파일을 읽어요. TV Time은 서비스를 종료했지만, 종료 전에 요청해 받은 gdpr-data.zip 파일이 있다면 시리즈, 에피소드, 영화, 평점, 목록을 지금도 가져올 수 있어요. 인식되지 않은 작품은 따로 알려 드리니 직접 추가하면 돼요."
  }
 }

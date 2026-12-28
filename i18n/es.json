@@ -51,7 +51,7 @@
   "accueil-personnalisable": "Pantalla de inicio personalizable",
   "statistiques": "Estadísticas",
   "theme-sombre-ou-clair": "Tema oscuro o claro",
-  "import-depuis-d-autres-applications": "Importación desde otras apps",
+  "import-depuis-d-autres-applications": "Importación desde TV Time, Trakt, Letterboxd…",
   "a-venir": "Próximamente",
   "developpement-du-volet-social-amis-et": "Más funciones sociales: amigos y comentarios",
   "badges-et-succes": "Insignias y logros",
@@ -108,7 +108,7 @@
   "c-est-un-detail-dont-on-ne-mesure-l": "Es un detalle cuya importancia solo se nota cuando lo tienes. Cuando una temporada todavía se está emitiendo, la mayoría de los contadores muestran el progreso sobre el total anunciado: has visto los seis episodios estrenados de diez, y te dicen que vas por el 60 % y que la temporada está sin terminar. No es verdad: estás al día.",
   "scrini-ne-compte-que-les-episodes": "Scrini solo cuenta los episodios que ya se han estrenado de verdad. Así, una serie que sigues semana a semana aparece como terminada mientras no haya nada nuevo, y vuelve a aparecer como pendiente el día en que sale un episodio. La diferencia entre «me quedan cuatro episodios» y «todavía no han salido» cambia lo que haces con tu noche.",
   "retrouver-ou-le-regarder": "Saber dónde verla",
-  "une-fois-l-episode-identifie-reste-a": "Una vez que sabes qué episodio toca, falta saber dónde está. Cada título indica las plataformas que lo ofrecen en el país o la región que elijas en los ajustes de la app, además de su reparto. Esta información procede de JustWatch, a través de TMDB: es tan fiable como sus datos, y una exclusiva que cambia de plataforma puede tardar unos días en reflejarse.",
+  "une-fois-l-episode-identifie-reste-a": "Una vez que sabes qué episodio toca, falta saber dónde está. Cada título indica las plataformas que lo ofrecen en el país o la región que elijas en los ajustes de la app, además de su reparto. Esta información procede de JustWatch, a través de TMDB: es tan fiable como sus datos, y una exclusiva que cambia de plataforma puede tardar unos días en reflejarse. Indica tus suscripciones en «Mis plataformas»: sus logos aparecen en los títulos, y el filtro «En mis plataformas» deja solo lo que ya puedes ver.",
   "ta-liste-t-appartient": "Tu lista es tuya",
   "tout-ce-que-tu-coches-s-exporte-au-format": "Todo lo que marcas se puede exportar en una hoja de cálculo desde «Exportar mis datos», en cualquier momento, sin pedir nada y sin esperas. Es la garantía que importa cuando confías años de series y películas a una aplicación: puedes llevártelo todo. Lo demás (qué se guarda, dónde y durante cuánto tiempo) se explica en la ",
   "politique-de-confidentialite-2": "política de privacidad",
@@ -336,6 +336,9 @@
   "tes-plateformes-de-streaming": "Plataformas de streaming a las que estás suscrito, si las indicas",
   "te-montrer-ce-que-tu-peux-regarder": "Tener en cuenta tus suscripciones al proponerte títulos. Por ahora, la lista solo se guarda: esta función llegará en una próxima versión. Se rellena y se vacía en Preferencias, y no se transmite a nadie.",
   "historique-des-imports": "Historial de importaciones: origen, nombre del archivo, títulos añadidos y las líneas del archivo que no se reconocieron",
-  "pouvoir-defaire-un-import": "Poder deshacer una importación y recuperar lo que no se pudo asociar a un título."
+  "pouvoir-defaire-un-import": "Poder deshacer una importación y recuperar lo que no se pudo asociar a un título.",
+  "tes-plateformes-de-streaming-sur-chaque": "Tus plataformas de streaming en cada título",
+  "peut-on-importer-sa-liste-depuis-une": "¿Se puede importar la lista desde otra app?",
+  "oui-depuis-letterboxd-trakt-tv-time": "Sí, desde Letterboxd, Trakt, TV Time, SeriesGuide, Refract o BetaSeries: en la app, «Importar mis datos» lee el archivo que generó su exportación. TV Time ha cerrado, pero su archivo gdpr-data.zip todavía se puede leer si lo pediste a tiempo: series, episodios, películas, notas y listas. Los títulos que no se reconocen se te indican, para que los añadas a mano."
  }
 }

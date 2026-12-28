@@ -51,7 +51,7 @@
   "accueil-personnalisable": "Accueil personnalisable",
   "statistiques": "Statistiques",
   "theme-sombre-ou-clair": "Thème sombre ou clair",
-  "import-depuis-d-autres-applications": "Import depuis d'autres applications",
+  "import-depuis-d-autres-applications": "Import depuis TV Time, Trakt, Letterboxd…",
   "a-venir": "À venir",
   "developpement-du-volet-social-amis-et": "Développement du volet social : amis et commentaires",
   "badges-et-succes": "Badges et succès",
@@ -108,7 +108,7 @@
   "c-est-un-detail-dont-on-ne-mesure-l": "C'est un détail dont on ne mesure l'importance qu'une fois qu'on l'a. Quand une saison diffuse encore, la plupart des compteurs affichent une progression sur le total annoncé : tu as vu les six épisodes parus sur dix, on t'annonce 60 % et une saison inachevée. C'est faux — tu es à jour.",
   "scrini-ne-compte-que-les-episodes": "Scrini ne compte que les épisodes réellement sortis. Une série suivie semaine après semaine se lit donc comme terminée tant qu'il n'y a rien de nouveau, et repasse en retard le jour où un épisode paraît. La différence entre « il me reste quatre épisodes » et « il n'y en a pas encore » change ce que tu fais de ta soirée.",
   "retrouver-ou-le-regarder": "Retrouver où le regarder",
-  "une-fois-l-episode-identifie-reste-a": "Une fois l'épisode identifié, reste à savoir sur quoi il est. Chaque titre indique les plateformes qui le proposent dans le pays choisi sous « Région », dans les paramètres de l'application — par défaut, celui de ton appareil —, ainsi que sa distribution. Cette information vient de JustWatch, via TMDB : elle vaut ce que vaut leur relevé, et une exclusivité qui change de main peut mettre quelques jours à s'y refléter.",
+  "une-fois-l-episode-identifie-reste-a": "Une fois l'épisode identifié, reste à savoir sur quoi il est. Chaque titre indique les plateformes qui le proposent dans le pays choisi sous « Région », dans les paramètres de l'application — par défaut, celui de ton appareil —, ainsi que sa distribution. Cette information vient de JustWatch, via TMDB : elle vaut ce que vaut leur relevé, et une exclusivité qui change de main peut mettre quelques jours à s'y refléter. Indique tes abonnements dans « Mes plateformes » : leurs logos s'affichent sur les titres, et le filtre « Sur mes plateformes » ne garde que ce que tu peux déjà regarder.",
   "ta-liste-t-appartient": "Ta liste t'appartient",
   "tout-ce-que-tu-coches-s-exporte-au-format": "Tout ce que tu coches s'exporte au format tableur depuis « Exporter mes données », dans les paramètres, à tout moment, sans demande à faire ni délai. C'est la garantie qui compte quand on confie des années de visionnage à une application : tu peux repartir avec. Le reste — ce qui est conservé, où, et pour combien de temps — est décrit dans la ",
   "politique-de-confidentialite-2": "politique de confidentialité",
@@ -336,6 +336,9 @@
   "tes-plateformes-de-streaming": "Plateformes de streaming auxquelles tu es abonné, si tu les indiques",
   "te-montrer-ce-que-tu-peux-regarder": "Tenir compte de tes abonnements pour te proposer des titres. Pour l'instant, la liste est seulement enregistrée : cette fonction arrivera dans une prochaine version. Elle se remplit et se vide dans les préférences, et n'est transmise à personne.",
   "historique-des-imports": "Historique des imports : source, nom du fichier, titres ajoutés, et les lignes du fichier qui n'ont pas été reconnues",
-  "pouvoir-defaire-un-import": "Pouvoir défaire un import, et retrouver ce qui n'a pas pu être rattaché à un titre."
+  "pouvoir-defaire-un-import": "Pouvoir défaire un import, et retrouver ce qui n'a pas pu être rattaché à un titre.",
+  "tes-plateformes-de-streaming-sur-chaque": "Tes plateformes de streaming sur chaque titre",
+  "peut-on-importer-sa-liste-depuis-une": "Peut-on importer sa liste depuis une autre application ?",
+  "oui-depuis-letterboxd-trakt-tv-time": "Oui, depuis Letterboxd, Trakt, TV Time, SeriesGuide, Refract ou BetaSeries : dans l'application, « Importer mes données » lit le fichier que leur export a produit. TV Time a fermé, mais l'archive gdpr-data.zip se lit encore si tu l'avais demandée à temps : séries, épisodes, films, notes et listes. Les titres qui n'ont pas été reconnus te sont indiqués, pour les ajouter à la main."
  }
 }

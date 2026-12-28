@@ -51,7 +51,7 @@
   "accueil-personnalisable": "Customizable home screen",
   "statistiques": "Stats",
   "theme-sombre-ou-clair": "Dark or light theme",
-  "import-depuis-d-autres-applications": "Import from other apps",
+  "import-depuis-d-autres-applications": "Import from TV Time, Trakt, Letterboxd…",
   "a-venir": "Coming soon",
   "developpement-du-volet-social-amis-et": "More social features: friends and comments",
   "badges-et-succes": "Badges and achievements",
@@ -108,7 +108,7 @@
   "c-est-un-detail-dont-on-ne-mesure-l": "It's one of those details you only appreciate once you have it. When a season is still airing, most trackers show your progress against the announced total: you've watched the six episodes out of ten that are out, so you're told 60% and an unfinished season. That's wrong — you're caught up.",
   "scrini-ne-compte-que-les-episodes": "Scrini only counts episodes that have actually aired. A series you follow week by week therefore shows as finished as long as there's nothing new, and goes back to behind the day a new episode drops. The difference between “I have four episodes left” and “there aren't any yet” changes what you do with your evening.",
   "retrouver-ou-le-regarder": "Find where to watch it",
-  "une-fois-l-episode-identifie-reste-a": "Once you know which episode is next, you still need to know where it's streaming. Each title shows the platforms that offer it in the country or region set in the app, along with its cast. This information comes from JustWatch, via TMDB: it's only as good as their data, and an exclusive that changes hands can take a few days to show up there.",
+  "une-fois-l-episode-identifie-reste-a": "Once you know which episode is next, you still need to know where it's streaming. Each title shows the platforms that offer it in the country or region set in the app, along with its cast. This information comes from JustWatch, via TMDB: it's only as good as their data, and an exclusive that changes hands can take a few days to show up there. Add your subscriptions under “My streaming services”: their logos appear on titles, and the “On my services” filter keeps only what you can already watch.",
   "ta-liste-t-appartient": "Your list belongs to you",
   "tout-ce-que-tu-coches-s-exporte-au-format": "Everything you check off can be exported as a spreadsheet from “Export my data” in Settings, anytime, with no request to make and no waiting. That's the guarantee that matters when you trust an app with years of viewing: you can leave with it. The rest — what's kept, where, and for how long — is described in the ",
   "politique-de-confidentialite-2": "privacy policy",
@@ -336,6 +336,9 @@
   "tes-plateformes-de-streaming": "Streaming services you subscribe to, if you tell us",
   "te-montrer-ce-que-tu-peux-regarder": "Take your subscriptions into account when suggesting titles. For now, the list is only saved: this feature will come in a future version. You fill it in and clear it in Preferences, and it isn't shared with anyone.",
   "historique-des-imports": "Import history: source, file name, titles added, and the lines of the file that weren't recognized",
-  "pouvoir-defaire-un-import": "Being able to undo an import, and to find what couldn't be matched to a title."
+  "pouvoir-defaire-un-import": "Being able to undo an import, and to find what couldn't be matched to a title.",
+  "tes-plateformes-de-streaming-sur-chaque": "Your streaming services on every title",
+  "peut-on-importer-sa-liste-depuis-une": "Can I import my list from another app?",
+  "oui-depuis-letterboxd-trakt-tv-time": "Yes, from Letterboxd, Trakt, TV Time, SeriesGuide, Refract or BetaSeries: in the app, “Import my data” reads the file their export produced. TV Time has shut down, but its gdpr-data.zip archive can still be read if you requested it in time: series, episodes, movies, ratings and lists. Any titles that weren't recognized are listed, so you can add them by hand."
  }
 }

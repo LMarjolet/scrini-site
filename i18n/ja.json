@@ -51,7 +51,7 @@
   "accueil-personnalisable": "ホーム画面のカスタマイズ",
   "statistiques": "統計",
   "theme-sombre-ou-clair": "ダーク／ライトテーマ",
-  "import-depuis-d-autres-applications": "他のアプリからインポート",
+  "import-depuis-d-autres-applications": "TV Time、Trakt、Letterboxdなどからインポート",
   "a-venir": "準備中",
   "developpement-du-volet-social-amis-et": "ソーシャル機能の拡充：フレンドとコメント",
   "badges-et-succes": "バッジと実績",
@@ -108,7 +108,7 @@
   "c-est-un-detail-dont-on-ne-mesure-l": "使ってみて初めて大切さがわかる、細かな点です。シーズンがまだ放送中のとき、多くのカウンターは発表済みの全話数を基準に進み具合を表示します。全10話のうち放送された6話をすべて観ていても、「60%」「シーズン未完了」と表示されてしまいます。でも実際は、最新話まで追いついているのです。",
   "scrini-ne-compte-que-les-episodes": "Scriniは、実際に放送・配信されたエピソードだけを数えます。毎週追いかけているドラマは、新しい話が出るまでは観終わった状態として表示され、新しいエピソードが出た日に未視聴に戻ります。「あと4話残っている」のか「まだ放送されていない」のか。その違いで、今夜の過ごし方が変わります。",
   "retrouver-ou-le-regarder": "どこで観られるかを確認する",
-  "une-fois-l-episode-identifie-reste-a": "観るエピソードが決まったら、あとはどこで観られるかです。各作品には、アプリで設定した国・地域でその作品を配信しているサービスと、キャストが表示されます。この情報はTMDB経由でJustWatchから取得しているため、正確さはそのデータ次第です。独占配信の権利が移った場合、反映までに数日かかることがあります。",
+  "une-fois-l-episode-identifie-reste-a": "観るエピソードが決まったら、あとはどこで観られるかです。各作品には、アプリで設定した国・地域でその作品を配信しているサービスと、キャストが表示されます。この情報はTMDB経由でJustWatchから取得しているため、正確さはそのデータ次第です。独占配信の権利が移った場合、反映までに数日かかることがあります。「契約中の配信サービス」に登録すると、作品にロゴが表示され、「契約中のサービスで配信」で、すぐに観られる作品だけに絞り込めます。",
   "ta-liste-t-appartient": "リストは利用者のもの",
   "tout-ce-que-tu-coches-s-exporte-au-format": "チェックした内容はすべて、「設定」の「データをエクスポート」から、いつでもスプレッドシート形式で書き出せます。申請も待ち時間も不要です。何年分もの視聴記録をアプリに預けるなら、いつでも持ち出せることが大切な保証になります。何をどこにどれだけの期間保存するかは、",
   "politique-de-confidentialite-2": "プライバシーポリシー",
@@ -336,6 +336,9 @@
   "tes-plateformes-de-streaming": "契約中の配信サービス（登録した場合のみ）",
   "te-montrer-ce-que-tu-peux-regarder": "契約内容をふまえて作品を提案するために使います。現時点ではリストを保存するだけで、この機能は今後のバージョンで追加されます。リストは環境設定で登録・解除でき、第三者に提供することはありません。",
   "historique-des-imports": "インポート履歴：取り込み元、ファイル名、追加した作品、認識できなかったファイルの行",
-  "pouvoir-defaire-un-import": "インポートを取り消したり、作品にひも付けられなかったものを確認したりするためです。"
+  "pouvoir-defaire-un-import": "インポートを取り消したり、作品にひも付けられなかったものを確認したりするためです。",
+  "tes-plateformes-de-streaming-sur-chaque": "契約中の配信サービスを各作品に表示",
+  "peut-on-importer-sa-liste-depuis-une": "他のアプリからリストをインポートできますか？",
+  "oui-depuis-letterboxd-trakt-tv-time": "はい。Letterboxd、Trakt、TV Time、SeriesGuide、Refract、BetaSeriesに対応しています。アプリの「データをインポート」で、各アプリから書き出したファイルを読み込めます。TV Timeはサービスを終了しましたが、終了前に請求したアーカイブ（gdpr-data.zip）があれば、シリーズ、エピソード、映画、評価、リストを今でも読み込めます。認識できなかった作品は一覧で表示されるので、手動で追加できます。"
  }
 }
