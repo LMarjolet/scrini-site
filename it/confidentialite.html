@@ -83,7 +83,8 @@
 <tr><td>Impostazioni della schermata iniziale: le righe che mantieni e il loro ordine</td><td>Ritrovare la tua home così come l'hai impostata, da un dispositivo all'altro. Non dicono nulla di ciò che guardi.</td></tr>
 <tr><td>Lingua dell'app (ad esempio italiano, inglese degli Stati Uniti)</td><td>Mostrare l'app, i titoli e le trame nella tua lingua su tutti i tuoi dispositivi. Viene ripresa dal tuo dispositivo al primo accesso e si può cambiare nelle impostazioni.</td></tr>
 <tr><td>Regioni del catalogo e del cinema (un paese ciascuna)</td><td>Mostrare ciò che esce e ciò che è in sala nel tuo paese, e dove guardare ogni titolo. Si impostano nelle impostazioni e, di default, seguono il paese del tuo dispositivo.</td></tr>
-<tr><td>Piattaforme di streaming a cui sei abbonato, se le indichi</td><td>Tenere conto dei tuoi abbonamenti per proporti dei titoli. Per ora l'elenco viene solo salvato: questa funzione arriverà in una prossima versione. Si compila e si svuota nelle Preferenze, e non viene trasmesso a nessuno.</td></tr>
+<tr><td>Piattaforme di streaming a cui sei abbonato, se le indichi</td><td>Indicarti, su ogni titolo, cosa è incluso nei tuoi abbonamenti, e mostrare solo quelli se lo chiedi. L'elenco si compila e si svuota nelle Preferenze, e non viene trasmesso a nessuno.</td></tr>
+<tr><td>Impostazioni degli avvisi di uscita: l'ora scelta per film, serie e anime, e i titoli di cui hai disattivato l'avviso o cambiato l'ora</td><td>Avvisarti all'ora che vuoi, e di ciò che vuoi, su tutti i tuoi dispositivi.</td></tr>
 <tr><td>Nome utente, se ne scegli uno</td><td>Chiamarti per nome nell'app. È unico e, per ora, nessun altro lo vede.</td></tr>
 <tr><td>Cronologia delle importazioni: origine, nome del file, titoli aggiunti e le righe del file non riconosciute</td><td>Poter annullare un’importazione e ritrovare ciò che non è stato possibile collegare a un titolo.</td></tr>
 </table>
@@ -93,6 +94,11 @@
 <p>Quando si verifica un malfunzionamento e l'app si riprende da sola — una fonte di dati non disponibile, una lista che non si carica — ne registra una traccia: <b>il punto interessato, il messaggio di errore, la versione dell'app e il sistema</b>. Altrimenti un guasto permanente sarebbe indistinguibile da un funzionamento normale.</p>
 <p>Queste registrazioni sono collegate al tuo account, il tempo necessario a distinguere un guasto che colpisce una persona da uno che le colpisce tutte. Vengono <b>cancellate dopo trenta giorni</b>, e immediatamente in caso di eliminazione dell'account. Gli indirizzi citati in un messaggio di errore vengono ripuliti dai loro parametri prima di essere scritti: una ricerca che non va a buon fine non lascia traccia di ciò che hai digitato.</p>
 <p>Non si tratta né di una misurazione dell'audience né di un monitoraggio dell'utilizzo: quando tutto funziona, non viene registrato nulla. La base giuridica è il <b>legittimo interesse</b> a mantenere il servizio funzionante.</p>
+
+<h3>Le tue richieste di assistenza</h3>
+<p>Quando ci scrivi dalla pagina Assistenza dell'app, conserviamo l'oggetto scelto, i tuoi messaggi, le nostre risposte e le relative date, per risponderti e permetterti di ritrovare la conversazione.</p>
+<p>A ogni nuova richiesta vengono allegati la versione dell'app, il tipo di dispositivo (Android, iOS o web), la lingua e <b>gli ultimi errori tecnici del tuo account</b>: dieci al massimo, degli ultimi sette giorni, presi dalle segnalazioni descritte sopra. Questa copia ci aiuta a capire che cosa è successo.</p>
+<p>Una richiesta e ciò che la accompagna vengono conservati finché il tuo account esiste. Scrivici per farne cancellare una prima. Non inserire password né informazioni sensibili. La base giuridica è l'esecuzione del servizio.</p>
 
 <h3>Il conteggio delle richieste al catalogo</h3>
 <p>Le schede di film e serie passano da un server relay (vedi TMDB più avanti). Perché un solo account non possa esaurire l'accesso di tutti, questo relay conta, <b>per account e per finestra di pochi minuti</b>, il numero di richieste che inoltra — un numero, nulla sul loro contenuto. Questo conteggio viene <b>cancellato ogni notte</b>. La base giuridica è il <b>legittimo interesse</b> a mantenere il servizio disponibile per tutti.</p>
@@ -115,7 +121,7 @@
 <section>
 <h2>Dove sono ospitati i tuoi dati</h2>
 <p>Il database e il servizio di autenticazione sono ospitati da <b>Supabase</b>, nella regione <b>eu-west-3 (Parigi, Francia)</b>: la tua libreria e il tuo account sono archiviati su server situati in Francia. Supabase è una società statunitense, la cui infrastruttura dati si trova in questo caso in Europa.</p>
-<p>Alcuni servizi di terzi, descritti più avanti, ricevono comunque dei dati e possono trattarli fuori dall'Unione europea: l'invio delle email di accesso, l'accesso con Google o Apple se lo scegli, le locandine e le immagini, caricate dai server di TMDB, e i servizi di Google (trailer di YouTube, versione web).</p>
+<p>Alcuni servizi di terzi, descritti più avanti, ricevono comunque dei dati e possono trattarli fuori dall'Unione europea: l'accesso con Google o Apple se lo scegli, le locandine e le immagini, caricate dai server di TMDB, e i servizi di Google (trailer di YouTube, versione web).</p>
 <p>Ogni account è isolato a livello del database stesso: le regole di sicurezza del server consentono la lettura e la scrittura di una riga solo all'account che l'ha creata.</p>
 </section>
 
@@ -124,8 +130,8 @@
 <h3>The Movie Database (TMDB)</h3>
 <p>Le schede di film e serie provengono da TMDB. Le tue richieste passano da un server relay che interroga TMDB <b>senza trasmettere la tua identità</b>: TMDB riceve la ricerca, mai l'informazione su chi la fa. La disponibilità in streaming proviene da JustWatch, tramite TMDB. Questa app utilizza l'API di TMDB ma non è approvata né certificata da TMDB.</p>
 <p>Le locandine e le immagini, invece, vengono caricate direttamente dai server di immagini di TMDB, che ricevono in quell'occasione il tuo indirizzo IP, ma né il tuo account né la tua libreria.</p>
-<h3>Resend (invio delle email)</h3>
-<p>I codici di accesso ti vengono inviati da <b>Resend</b>, società statunitense, che riceve in questa occasione il tuo indirizzo email e il codice. Non ha accesso né alla tua libreria né al resto dei tuoi dati.</p>
+<h3>Amazon SES (invio delle email)</h3>
+<p>I codici di accesso ti vengono inviati da <b>Amazon SES</b>, un servizio di Amazon Web Services, che riceve in questa occasione il tuo indirizzo email e il codice. Le email partono dai suoi server di Stoccolma, in Svezia. Amazon Web Services è una società statunitense; non ha accesso né alla tua libreria né al resto dei tuoi dati.</p>
 <h3>Accesso con Google o Apple</h3>
 <p>Se scegli di accedere con un account Google o Apple, il fornitore interessato sa che accedi a Scrini e ci trasmette il tuo indirizzo email, il tuo nome e — per Google — l'indirizzo della tua foto profilo. Questi ultimi due non sono richiesti da nessuna funzione dell'app. Vengono conservati con il tuo account, senza essere letti né mostrati. Non riceviamo né la tua password né il contenuto del tuo account presso di loro. L'accesso con un codice ricevuto via email evita del tutto questo passaggio.</p>
 <h3>YouTube (trailer)</h3>
@@ -136,7 +142,7 @@
 
 <section>
 <h2>Per quanto tempo vengono conservati i tuoi dati</h2>
-<p>Finché il tuo account esiste, con due eccezioni: le segnalazioni di errore descritte sopra si cancellano da sole dopo trenta giorni, e il conteggio delle richieste al catalogo ogni notte. Non c'è alcuna archiviazione: all'eliminazione dell'account, tutti i dati descritti sopra vengono cancellati dal database, senza che ne venga conservata alcuna copia.</p>
+<p>Finché il tuo account esiste, con due eccezioni: le segnalazioni di errore descritte sopra si cancellano da sole dopo trenta giorni, e il conteggio delle richieste al catalogo ogni notte. Gli errori allegati a una richiesta di assistenza, invece, vengono conservati insieme a essa. Non c'è alcuna archiviazione: all'eliminazione dell'account, tutti i dati descritti sopra vengono cancellati dal database, senza che ne venga conservata alcuna copia.</p>
 </section>
 
 <section>

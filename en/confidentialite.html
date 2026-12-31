@@ -83,7 +83,8 @@
 <tr><td>Home screen settings: the rows you keep, and their order</td><td>To bring back your home screen just as you set it up, from one device to another. They say nothing about what you watch.</td></tr>
 <tr><td>App language (for example French (France), English (US))</td><td>To show the app, titles and synopses in your language on all your devices. It's taken from your device the first time you sign in, and you can change it in the settings.</td></tr>
 <tr><td>Catalog and theater regions (one country each)</td><td>Show what's coming out and what's playing in theaters in your country, and where to watch each title. They're set in Settings, and follow your device's country by default.</td></tr>
-<tr><td>Streaming services you subscribe to, if you tell us</td><td>Take your subscriptions into account when suggesting titles. For now, the list is only saved: this feature will come in a future version. You fill it in and clear it in Preferences, and it isn't shared with anyone.</td></tr>
+<tr><td>Streaming services you subscribe to, if you tell us</td><td>Show you, on each title, what your subscriptions include, and show only those titles if you ask. You fill the list in and clear it in Preferences, and it isn't shared with anyone.</td></tr>
+<tr><td>Release alert settings: the time chosen for movies, series and anime, and the titles whose alert you turned off or moved to another time</td><td>To alert you when you want, about what you want, on all your devices.</td></tr>
 <tr><td>Username, if you choose one</td><td>Naming you in the app. It's unique, and no one else sees it for now.</td></tr>
 <tr><td>Import history: source, file name, titles added, and the lines of the file that weren't recognized</td><td>Being able to undo an import, and to find what couldn't be matched to a title.</td></tr>
 </table>
@@ -93,6 +94,11 @@
 <p>When something breaks and the app recovers on its own — a data source that's unavailable, a list that won't load — it logs a trace of it: <b>where it happened, the error message, the app version and the operating system</b>. Otherwise, a permanent outage would be impossible to tell apart from normal operation.</p>
 <p>These records are linked to your account, so we can tell an outage that affects one person from one that affects everyone. They are <b>deleted after thirty days</b>, and immediately when the account is deleted. Any web addresses quoted in an error message have their parameters stripped before being written: a failed search doesn't leave behind what you typed.</p>
 <p>This is neither audience measurement nor usage tracking: nothing is logged when everything works. The legal basis is our <b>legitimate interest</b> in keeping the service running.</p>
+
+<h3>Your support requests</h3>
+<p>When you write to us from the app's Support page, we keep the subject you chose, your messages, our replies and their dates, so we can answer you and you can find the conversation again.</p>
+<p>Each new request comes with the app version, the device type (Android, iOS or web), the language and <b>your account's most recent technical errors</b>: ten at most, from the last seven days, taken from the reports described above. This copy helps us understand what happened.</p>
+<p>A request and what comes with it are kept for as long as your account exists. Write to us to have one deleted sooner. Don't include passwords or sensitive information. The legal basis is the performance of the service.</p>
 
 <h3>Counting catalog requests</h3>
 <p>Movie and TV show pages go through a relay server (see TMDB below). So that a single account can't use up everyone's access, this relay counts, <b>per account and per window of a few minutes</b>, the number of requests it forwards — a number, nothing about their content. This count is <b>deleted every night</b>. The legal basis is our <b>legitimate interest</b> in keeping the service available to everyone.</p>
@@ -115,7 +121,7 @@
 <section>
 <h2>Where your data is hosted</h2>
 <p>The database and the authentication service are hosted by <b>Supabase</b>, in the <b>eu-west-3 (Paris, France)</b> region: your library and your account are stored on servers located in France. Supabase is an American company, whose data infrastructure here is in Europe.</p>
-<p>Some third-party services, described below, do receive data and may process it outside the European Union: the delivery of sign-in emails, Google or Apple sign-in if you choose it, posters and images, loaded from TMDB's servers, and Google services (YouTube trailers, the web version).</p>
+<p>Some third-party services, described below, do receive data and may process it outside the European Union: Google or Apple sign-in if you choose it, posters and images, loaded from TMDB's servers, and Google services (YouTube trailers, the web version).</p>
 <p>Each account is isolated at the database level itself: the server's security rules only allow a row to be read and written by the account that created it.</p>
 </section>
 
@@ -124,8 +130,8 @@
 <h3>The Movie Database (TMDB)</h3>
 <p>Movie and TV show pages come from TMDB. Your requests go through a relay server that queries TMDB <b>without passing on your identity</b>: TMDB receives the search, never who made it. Streaming availability comes from JustWatch, via TMDB. This app uses the TMDB API but is not endorsed or certified by TMDB.</p>
 <p>Posters and images, however, are loaded directly from TMDB's image servers, which receive your IP address in the process — but neither your account nor your library.</p>
-<h3>Resend (sending emails)</h3>
-<p>Sign-in codes are sent to you by <b>Resend</b>, an American company, which receives your email address and the code for that purpose. It has no access to your library or to the rest of your data.</p>
+<h3>Amazon SES (sending emails)</h3>
+<p>Sign-in codes are sent to you by <b>Amazon SES</b>, an Amazon Web Services service, which receives your email address and the code for that purpose. The emails leave from its servers in Stockholm, Sweden. Amazon Web Services is an American company; it has no access to your library or to the rest of your data.</p>
 <h3>Signing in with Google or Apple</h3>
 <p>If you choose to sign in with a Google or Apple account, that provider knows you're signing in to Scrini and sends us your email address, your name and — for Google — the address of your profile picture. None of the app's features ask for the last two. They're kept with your account, without being read or displayed. We never receive your password or the contents of your account with them. Signing in with a code sent by email avoids this step entirely.</p>
 <h3>YouTube (trailers)</h3>
@@ -136,7 +142,7 @@
 
 <section>
 <h2>How long your data is kept</h2>
-<p>For as long as your account exists, with two exceptions: the error reports described above delete themselves after thirty days, and the catalog request count every night. There is no archiving: when the account is deleted, all the data described above is erased from the database, with no copy kept.</p>
+<p>For as long as your account exists, with two exceptions: the error reports described above delete themselves after thirty days, and the catalog request count every night. Errors attached to a support request, however, are kept with it. There is no archiving: when the account is deleted, all the data described above is erased from the database, with no copy kept.</p>
 </section>
 
 <section>

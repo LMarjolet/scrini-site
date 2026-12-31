@@ -83,7 +83,8 @@
 <tr><td>Configurações da tela inicial: as seções que você mantém e a ordem delas</td><td>Encontrar sua tela inicial do jeito que você a deixou, de um aparelho para outro. Elas não dizem nada sobre o que você assiste.</td></tr>
 <tr><td>Idioma do app (por exemplo, português do Brasil, inglês dos Estados Unidos)</td><td>Exibir o app, os títulos e as sinopses no seu idioma em todos os seus aparelhos. Ele é copiado do seu aparelho no primeiro login e pode ser mudado nas configurações.</td></tr>
 <tr><td>Regiões do catálogo e dos cinemas (um país cada)</td><td>Mostrar o que está sendo lançado e o que está em cartaz no seu país, e onde assistir a cada título. Elas são definidas nas configurações e, por padrão, seguem o país do seu aparelho.</td></tr>
-<tr><td>Plataformas de streaming que você assina, se você as indicar</td><td>Levar em conta suas assinaturas ao sugerir títulos. Por enquanto, a lista é apenas guardada: esse recurso chegará em uma próxima versão. Ela é preenchida e esvaziada em Preferências, e não é repassada a ninguém.</td></tr>
+<tr><td>Plataformas de streaming que você assina, se você as indicar</td><td>Mostrar, em cada título, o que suas assinaturas incluem, e exibir só esses se você pedir. A lista é preenchida e esvaziada em Preferências, e não é repassada a ninguém.</td></tr>
+<tr><td>Configurações dos alertas de lançamento: o horário escolhido para filmes, séries e animes, e os títulos cujo alerta você desativou ou mudou de horário</td><td>Avisar você no horário que quiser, sobre o que quiser, em todos os seus aparelhos.</td></tr>
 <tr><td>Nome de usuário, se você escolher um</td><td>Identificar você no app. Ele é único e, por enquanto, ninguém mais o vê.</td></tr>
 <tr><td>Histórico de importações: origem, nome do arquivo, títulos adicionados e as linhas do arquivo que não foram reconhecidas</td><td>Poder desfazer uma importação e recuperar o que não pôde ser associado a um título.</td></tr>
 </table>
@@ -93,6 +94,11 @@
 <p>Quando ocorre uma falha e o app se recupera sozinho — uma fonte de dados indisponível, uma lista que não carrega —, ele registra o que aconteceu: <b>o ponto afetado, a mensagem de erro, a versão do app e o sistema</b>. Sem isso, uma falha permanente seria impossível de distinguir de um funcionamento normal.</p>
 <p>Esses registros ficam vinculados à sua conta, o tempo necessário para distinguir uma falha que afeta uma pessoa de uma falha que afeta todo mundo. Eles são <b>apagados depois de trinta dias</b>, e imediatamente quando a conta é excluída. Os endereços citados em uma mensagem de erro têm seus parâmetros removidos antes de serem gravados: uma busca que falha não deixa registrado o que você digitou.</p>
 <p>Isso não é medição de audiência nem acompanhamento de uso: nada é registrado quando tudo corre bem. A base legal é o <b>interesse legítimo</b> em manter o serviço funcionando.</p>
+
+<h3>Seus pedidos ao suporte</h3>
+<p>Quando você nos escreve pela página Suporte do app, guardamos o assunto escolhido, suas mensagens, nossas respostas e as datas, para responder e para que você possa rever a conversa.</p>
+<p>A cada novo pedido são anexados a versão do app, o tipo de aparelho (Android, iOS ou web), o idioma e <b>os últimos erros técnicos da sua conta</b>: dez no máximo, dos últimos sete dias, tirados dos relatórios descritos acima. Essa cópia nos ajuda a entender o que aconteceu.</p>
+<p>Um pedido e o que o acompanha são guardados enquanto sua conta existir. Escreva para nós se quiser apagar algum antes. Não inclua senhas nem informações sensíveis. A base legal é a execução do serviço.</p>
 
 <h3>A contagem das consultas ao catálogo</h3>
 <p>As fichas de filmes e séries passam por um servidor intermediário (veja TMDB mais abaixo). Para que uma única conta não possa esgotar o acesso de todo mundo, esse intermediário conta, <b>por conta e por janela de alguns minutos</b>, o número de requisições que repassa — um número, nada sobre o conteúdo delas. Essa contagem é <b>apagada toda noite</b>. A base legal é o <b>interesse legítimo</b> em manter o serviço disponível para todos.</p>
@@ -115,7 +121,7 @@
 <section>
 <h2>Onde seus dados ficam hospedados</h2>
 <p>O banco de dados e o serviço de autenticação são hospedados pela <b>Supabase</b>, na região <b>eu-west-3 (Paris, França)</b>: sua biblioteca e sua conta ficam armazenadas em servidores localizados na França. A Supabase é uma empresa americana, cuja infraestrutura de dados fica, neste caso, na Europa.</p>
-<p>Alguns serviços de terceiros, descritos mais abaixo, recebem no entanto dados e podem tratá-los fora da União Europeia: o envio dos e-mails de login, o login com o Google ou a Apple, se você escolher, os pôsteres e as imagens, carregados dos servidores do TMDB, e os serviços do Google (trailers do YouTube, versão web).</p>
+<p>Alguns serviços de terceiros, descritos mais abaixo, recebem no entanto dados e podem tratá-los fora da União Europeia: o login com o Google ou a Apple, se você escolher, os pôsteres e as imagens, carregados dos servidores do TMDB, e os serviços do Google (trailers do YouTube, versão web).</p>
 <p>Cada conta é isolada no nível do próprio banco de dados: as regras de segurança do servidor só permitem ler e gravar uma linha à conta que a criou.</p>
 </section>
 
@@ -124,8 +130,8 @@
 <h3>The Movie Database (TMDB)</h3>
 <p>As fichas de filmes e séries vêm do TMDB. Suas requisições passam por um servidor intermediário que consulta o TMDB <b>sem transmitir sua identidade</b>: o TMDB recebe a busca, nunca a informação de quem a fez. A disponibilidade nos streamings vem do JustWatch, via TMDB. Este app usa a API do TMDB, mas não é endossado nem certificado pelo TMDB.</p>
 <p>Já os pôsteres e as imagens são carregados diretamente dos servidores de imagens do TMDB, que recebem nessa ocasião seu endereço IP, mas não sua conta nem sua biblioteca.</p>
-<h3>Resend (envio dos e-mails)</h3>
-<p>Os códigos de login são enviados a você pela <b>Resend</b>, empresa americana, que recebe nessa ocasião seu endereço de e-mail e o código. Ela não tem acesso à sua biblioteca nem ao restante dos seus dados.</p>
+<h3>Amazon SES (envio dos e-mails)</h3>
+<p>Os códigos de login são enviados a você pelo <b>Amazon SES</b>, um serviço da Amazon Web Services, que recebe nessa ocasião seu endereço de e-mail e o código. Os e-mails saem dos servidores dela em Estocolmo, na Suécia. A Amazon Web Services é uma empresa americana; ela não tem acesso à sua biblioteca nem ao restante dos seus dados.</p>
 <h3>Login com Google ou Apple</h3>
 <p>Se você escolher entrar com uma conta Google ou Apple, o provedor em questão fica sabendo que você entra no Scrini e nos envia seu endereço de e-mail, seu nome e — no caso do Google — o endereço da sua foto de perfil. Esses dois últimos dados não são pedidos por nenhuma função do app. Eles são guardados com a sua conta, sem serem lidos nem exibidos. Não recebemos sua senha nem o conteúdo da sua conta nesses serviços. O login com código recebido por e-mail evita totalmente essa etapa.</p>
 <h3>YouTube (trailers)</h3>
@@ -136,7 +142,7 @@
 
 <section>
 <h2>Por quanto tempo seus dados são guardados</h2>
-<p>Enquanto sua conta existir, com duas exceções: os relatórios de erro descritos acima se apagam sozinhos depois de trinta dias, e a contagem das consultas ao catálogo, toda noite. Não há arquivamento: quando a conta é excluída, todos os dados descritos acima são apagados do banco de dados, sem nenhuma cópia guardada.</p>
+<p>Enquanto sua conta existir, com duas exceções: os relatórios de erro descritos acima se apagam sozinhos depois de trinta dias, e a contagem das consultas ao catálogo, toda noite. Já os erros anexados a um pedido ao suporte são guardados com ele. Não há arquivamento: quando a conta é excluída, todos os dados descritos acima são apagados do banco de dados, sem nenhuma cópia guardada.</p>
 </section>
 
 <section>
